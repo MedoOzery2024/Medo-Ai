@@ -1,0 +1,127 @@
+.footer {
+  background: linear-gradient(135deg, rgba(10, 10, 10, 0.95), rgba(26, 26, 26, 0.95));
+  border-top: 2px solid var(--border-gold);
+  box-shadow: 0 -4px 20px var(--shadow-gold);
+  padding: 30px 20px;
+  margin-top: auto;
+  backdrop-filter: blur(10px);
+}
+
+.footer-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.developer-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 18px;
+  color: var(--text-white);
+}
+
+.footer-icon {
+  font-size: 24px;
+  color: var(--primary-gold);
+  animation: pulse 2s infinite;
+}
+
+.developer-name {
+  margin: 0;
+  text-align: center;
+}
+
+.highlight {
+  color: var(--primary-gold);
+  font-weight: bold;
+  background: linear-gradient(135deg, var(--primary-gold), var(--secondary-gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.footer-divider {
+  width: 100%;
+  max-width: 600px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--primary-gold), transparent);
+}
+
+.copyright {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  color: var(--text-gray);
+}
+
+.copyright p {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.heart-icon {
+  color: #ff4444;
+  animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+}
+
+.footer-note {
+  font-size: 14px;
+  color: var(--text-gray);
+  text-align: center;
+}
+
+.footer-note p {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 20px 15px;
+  }
+  
+  .developer-info {
+    font-size: 16px;
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .copyright {
+    font-size: 14px;
+    flex-direction: column;
+  }
+  
+  .footer-note {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .developer-info {
+    font-size: 14px;
+  }
+  
+  .footer-icon {
+    font-size: 20px;
+  }
+  
+  .copyright {
+    font-size: 12px;
+  }
+}
+
